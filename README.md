@@ -1,25 +1,35 @@
 # Least Square Practice
 
-Python implementations of simple linear regression using the Least Squares method with `numpy` and `matplotlib`.
+This repository contains my Python practice programs based on the Least Squares method. I have used Jupyter Notebook in Anaconda to perform calculations and create graphical representations.
 
-## Programs
+## Programs Included
 
-1. **Problem 1: Least Squares Line**
-   - Fits a least squares regression line ($y = a + bx$) to a given set of $(x, y)$ data points (`x = [1, 2, 3, 4, 5]`, `y = [2, 4, 5, 4, 5]`).
-   - Prints the regression equation (`y = 2.20 + 0.60x`) and plots the scatter points alongside the best-fit line.
+### 1. Problem 1: Least Squares Line
+- Uses a given set of X and Y values.
+- Calculates the best-fit straight line using the Least Squares method.
+- Displays the regression equation.
+- Shows the original data points and best-fit line in a graph.
 
-2. **Problem 2: Sales Trend & 2024 Forecast**
-   - Analyzes historical sales data from 2019 to 2023 (`[10, 12, 15, 14, 19]` crore).
-   - Computes the linear trend line (`y = -4028.00 + 2.00x`), forecasts 2024 sales (`20.00 crore`), and visualizes actual sales, the trend line, and the 2024 forecast point.
+### 2. Problem 2: Sales Trend & 2024 Forecast
+- Uses sales data from 2019 to 2023.
+- Calculates the overall sales trend.
+- Predicts the sales for 2024.
+- Displays actual sales, the trend line, and predicted sales using a graph.
 
 ## Requirements
-
-- Python 3.x
-- `numpy`
-- `matplotlib`
+- Python
+- Anaconda Navigator
+- Jupyter Notebook
+- NumPy
+- Matplotlib
 
 ## How to Run
+1. Open Anaconda Navigator.
+2. Launch Jupyter Notebook.
+3. Open the downloaded or cloned repository.
+4. Open the `.ipynb` notebook file.
+5. Run all the cells to see the results and graphs.
 
-1. Install the required libraries:
-   ```bash
-   pip install numpy matplotlib
+## Learning Outcome
+
+Through these programs, I learned how to apply the Least Squares method, calculate a regression line, understand sales trends, and predict future values using Python.
